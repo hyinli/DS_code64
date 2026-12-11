@@ -2,7 +2,7 @@
 # DS_code64 DS2: download fixed reference FASTA/GTF, verify hashes, build CDS FASTA.
 set -euo pipefail
 
-BASE=/mnt/e/2026all/2026paper/mypaper/DS_code64/DS2
+BASE="${DS_CODE64_ROOT:?set DS_CODE64_ROOT to DS_code64 project root}/DS2"
 REF="$BASE/reference"
 SCRIPTS="$BASE/scripts"
 MM="$HOME/micromamba/bin/micromamba"

@@ -9,6 +9,16 @@ Analysis scripts and small summary tables for the DS_code64 study. Raw reads, pe
 - `results/`: small summary tables only (pretest, main analysis, nonzero sensitivity analysis, negative controls, sparsity QC, P-site offsets).
 - `docs/`: preregistered design, reference freeze record, and software environment report.
 
+## Running the scripts
+
+Scripts use the environment variable `DS_CODE64_ROOT` to locate the project root; no absolute local paths are hard-coded. Set it once before running, for example:
+
+```bash
+export DS_CODE64_ROOT=/path/to/DS_code64
+```
+
+The directory structure expected by the scripts is `DS2/scripts/`, `DS2/raw/`, `DS2/clean/`, `DS2/alignment/`, `DS2/psite/`, `DS2/counts/`, `DS3/scripts/`, `DS3/results/` under that root.
+
 ## Reproducibility notes
 
 - The preregistered design is `docs/DS1_preregistration_design.md`.

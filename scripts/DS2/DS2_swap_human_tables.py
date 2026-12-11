@@ -5,11 +5,12 @@ in alignment_qc.csv / clean_manifest.csv, so downstream P-site code excludes
 them by Status. Appends the true Ribo runs from the add-table if present.
 """
 
+import os
 import csv
 import shutil
 from pathlib import Path
 
-BASE = Path("/mnt/e/2026all/2026paper/mypaper/DS_code64/DS2")
+BASE = Path(os.environ.get("DS_CODE64_ROOT", ".")) / "DS2"
 INVALID = {"SRR32117078", "SRR32117079"}
 REASON = "INVALID_LIBRARY: GEO states mRNA half-life-seq (t1/2), not Ribo-seq; 150nt reads"
 

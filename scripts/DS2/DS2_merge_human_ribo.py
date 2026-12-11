@@ -1,10 +1,11 @@
 """DS2: append the two true human Ribo runs into DS2 master tables."""
 
+import os
 import csv
 import time
 from pathlib import Path
 
-BASE = Path("/mnt/e/2026all/2026paper/mypaper/DS_code64/DS2")
+BASE = Path(os.environ.get("DS_CODE64_ROOT", ".")) / "DS2"
 RUNS = {
     "SRR32117086": {
         "url": "https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR321/086/SRR32117086/SRR32117086_1.fastq.gz",

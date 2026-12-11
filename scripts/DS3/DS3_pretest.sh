@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # DS_code64 DS3: diagnostic pretest only. No effect sizes, no manuscript claims.
 set -uo pipefail
-BASE=/mnt/e/2026all/2026paper/mypaper/DS_code64
+BASE="${DS_CODE64_ROOT:?set DS_CODE64_ROOT to DS_code64 project root}"
 MM="$HOME/micromamba/bin/micromamba"
 
 mkdir -p "$BASE/DS3/results"

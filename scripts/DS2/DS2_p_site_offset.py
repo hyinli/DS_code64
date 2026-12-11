@@ -248,7 +248,7 @@ def main():
         sp = "ecoli" if r["Species"].startswith("Escherichia") else (
             "yeast" if r["Species"].startswith("Saccharomyces") else "human")
         run = r["Run"]
-        # BAM path in the QC table is already a WSL path (/mnt/e/...);
+        # BAM path in the QC table is already a WSL-style absolute path;
         # this script runs inside WSL, so use it as-is.
         bam = Path(r["BAM"])
         per_len = collect_from_bam(bam, indices[sp])

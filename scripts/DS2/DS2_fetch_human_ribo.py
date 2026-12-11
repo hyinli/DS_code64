@@ -6,13 +6,14 @@ R1 alone is sufficient: the footprint 5' end is on R1, R2 only re-sequences
 the reverse complement of the same short footprint.
 """
 
+import os
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from DS2_download_parallel import transfer  # noqa: E402
 
-BASE = Path("/mnt/e/2026all/2026paper/mypaper/DS_code64/DS2")
+BASE = Path(os.environ.get("DS_CODE64_ROOT", ".")) / "DS2"
 
 RECS = [
     {

@@ -3,7 +3,7 @@
 # then re-align and re-estimate P-site offsets. No re-download.
 set -euo pipefail
 
-BASE=/mnt/e/2026all/2026paper/mypaper/DS_code64/DS2
+BASE="${DS_CODE64_ROOT:?set DS_CODE64_ROOT to DS_code64 project root}/DS2"
 SCRIPTS="$BASE/scripts"
 MM="$HOME/micromamba/bin/micromamba"
 # Confirmed from read 3' ends: TGGAATTCTCGGGTGCCAAGGAACTCCAGT...

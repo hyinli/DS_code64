@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # DS3 prerequisite 1: explicit zero-count expansion over frozen CDS set.
 set -uo pipefail
-BASE=/mnt/e/2026all/2026paper/mypaper/DS_code64
+BASE="${DS_CODE64_ROOT:?set DS_CODE64_ROOT to DS_code64 project root}"
 MM="$HOME/micromamba/bin/micromamba"
 
 "$MM" run -n ds_code64 python "$BASE/DS3/scripts/DS3_build_full_counts.py" \

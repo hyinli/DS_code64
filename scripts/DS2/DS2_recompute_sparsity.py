@@ -4,12 +4,13 @@ NonZero_Genes uses unique Gene_ID (not gene x dataset), matching the
 pre-registered criterion: >=10 genes with nonzero observation.
 """
 
+import os
 import csv
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-BASE = Path("/mnt/e/2026all/2026paper/mypaper/DS_code64/DS2")
+BASE = Path(os.environ.get("DS_CODE64_ROOT", ".")) / "DS2"
 
 
 def main():

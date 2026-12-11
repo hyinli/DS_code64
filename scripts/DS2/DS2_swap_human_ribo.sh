@@ -3,7 +3,7 @@
 # Ribo-seq runs SRR32117086/87. Only R1 is used (footprint 5' end).
 set -euo pipefail
 
-BASE=/mnt/e/2026all/2026paper/mypaper/DS_code64/DS2
+BASE="${DS_CODE64_ROOT:?set DS_CODE64_ROOT to DS_code64 project root}/DS2"
 SCRIPTS="$BASE/scripts"
 MM="$HOME/micromamba/bin/micromamba"
 

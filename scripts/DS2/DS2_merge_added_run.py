@@ -5,11 +5,12 @@ without rewriting existing rows. Field order is taken from each target
 header so columns never shift.
 """
 
+import os
 import csv
 import time
 from pathlib import Path
 
-BASE = Path("/mnt/e/2026all/2026paper/mypaper/DS_code64/DS2")
+BASE = Path(os.environ.get("DS_CODE64_ROOT", ".")) / "DS2"
 RUN = "SRR29031432"
 GSE = "GSE267513"
 SPECIES = "Saccharomyces cerevisiae"

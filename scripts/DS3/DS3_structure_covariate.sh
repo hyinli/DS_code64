@@ -2,7 +2,7 @@
 # DS3 prerequisite 2: RNAplfold per-codon single-strand probability.
 # Usage: bash DS3_structure_covariate.sh ecoli [limit]
 set -uo pipefail
-BASE=/mnt/e/2026all/2026paper/mypaper/DS_code64
+BASE="${DS_CODE64_ROOT:?set DS_CODE64_ROOT to DS_code64 project root}"
 MM="$HOME/micromamba/bin/micromamba"
 SP="${1:?species required: ecoli|yeast|human}"
 LIMIT="${2:-0}"

@@ -2,7 +2,7 @@
 # DS_code64 DS2: add two independent GSEs (yeast GSE270790, ecoli GSE276379).
 # All outputs go to DS2_extra/; existing DS2 results are untouched.
 set -euo pipefail
-BASE=/mnt/e/2026all/2026paper/mypaper/DS_code64/DS2
+BASE="${DS_CODE64_ROOT:?set DS_CODE64_ROOT to DS_code64 project root}/DS2"
 EXTRA="$BASE/../DS2_extra"
 SCRIPTS="$BASE/scripts"
 MM="$HOME/micromamba/bin/micromamba"

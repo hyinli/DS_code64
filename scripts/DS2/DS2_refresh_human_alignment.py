@@ -1,9 +1,10 @@
 """DS2: replace existing human Ribo alignment rows with retrimmed QC."""
 
+import os
 import csv
 from pathlib import Path
 
-BASE = Path("/mnt/e/2026all/2026paper/mypaper/DS_code64/DS2")
+BASE = Path(os.environ.get("DS_CODE64_ROOT", ".")) / "DS2"
 RUNS = {"SRR32117086", "SRR32117087"}
 
 
